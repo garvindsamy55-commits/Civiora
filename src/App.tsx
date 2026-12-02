@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Route, Routes } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import { ThemeProvider } from './context/ThemeContext';
 import { CivicProvider } from './context/CivicContext';
@@ -16,7 +16,7 @@ export function App() {
   return (
     <ThemeProvider>
       <CivicProvider>
-        <BrowserRouter>
+        <HashRouter>
           <div className="min-h-screen relative flex flex-col">
             <AuroraBackground />
             <Navbar />
@@ -35,7 +35,7 @@ export function App() {
             </main>
             <CivicAIAssistant />
           </div>
-        </BrowserRouter>
+        </HashRouter>
       </CivicProvider>
     </ThemeProvider>
   );
