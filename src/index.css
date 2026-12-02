@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #F6F8FC;
+    --bg-secondary: #FFFFFF;
+    --bg-tertiary: #EEEAFE;
+    --text-primary: #10152B;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+    --border-subtle: rgba(16, 21, 43, 0.08);
+    --border-glow: rgba(19, 198, 176, 0.35);
+    --glass-bg: rgba(255, 255, 255, 0.72);
+    --glass-border: rgba(16, 21, 43, 0.1);
+    --card-shadow: 0 10px 30px -10px rgba(16, 21, 43, 0.08);
+  }
+
+  .dark {
+    --bg-primary: #0B0F1F;
+    --bg-secondary: #10152B;
+    --bg-tertiary: #191F3D;
+    --text-primary: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-glow: rgba(19, 198, 176, 0.45);
+    --glass-bg: rgba(16, 21, 43, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --card-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Aurora Custom Utilities */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--card-shadow);
+}
+
+.aurora-gradient-text {
+  background: linear-gradient(135deg, #13C6B0 0%, #39BDF8 50%, #7957FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.aurora-btn-primary {
+  background: linear-gradient(135deg, #13C6B0 0%, #39BDF8 100%);
+  color: #0B0F1F;
+  font-weight: 600;
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 4px 20px -4px rgba(19, 198, 176, 0.5);
+}
+
+.aurora-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px -4px rgba(19, 198, 176, 0.7);
+}
+
+.aurora-btn-violet {
+  background: linear-gradient(135deg, #7957FF 0%, #39BDF8 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 4px 20px -4px rgba(121, 87, 255, 0.45);
+}
+
+.aurora-btn-violet:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px -4px rgba(121, 87, 255, 0.65);
+}
+
+.aurora-grid-bg {
+  background-size: 48px 48px;
+  background-image: 
+    linear-gradient(to right, var(--border-subtle) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-subtle) 1px, transparent 1px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(121, 87, 255, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(19, 198, 176, 0.6);
+}
+
+/* Leaflet Dark Mode Overrides */
+.dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+.leaflet-container {
+  font-family: 'Inter', sans-serif !important;
+  border-radius: 1rem;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
