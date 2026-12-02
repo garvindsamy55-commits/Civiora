@@ -17,16 +17,6 @@
 
 ---
 
-## Screenshots
-
-> Add your captured screenshots to `docs/screenshots/` to display them here:
-
-| Login & Role Access | Landing Page (Aurora Hero) | Authority Command Centre |
-| :---: | :---: | :---: |
-| ![Login Page](docs/screenshots/login.png) | ![Landing Page](docs/screenshots/landing.png) | ![Authority Command Centre](docs/screenshots/command-centre.png) |
-
----
-
 ## Key Features
 
 - **Role-Based Authentication (`/`)**: Split-screen sign-in & registration supporting **Citizen**, **Municipal Authority**, **Field Officer**, and **System Administrator** roles.
