@@ -12,6 +12,12 @@
 - **Live Application**: https://garvindsamy55-commits.github.io/CIVIORA-AI/
 - **Source Repository**: https://github.com/garvindsamy55-commits/CIVIORA-AI
 
+## Screenshots
+
+| Interactive Map Pinning | Guided Review & Submit | Instant Tracking Confirmation |
+| :---: | :---: | :---: |
+| ![Interactive Map Pinning](docs/screenshots/report-location.jpg) | ![Guided Review & Submit](docs/screenshots/report-review.jpg) | ![Instant Tracking Confirmation](docs/screenshots/report-success.jpg) |
+
 ## Overview
 
 CIVIORA AI transforms everyday civic reporting into accountable municipal action using guided multi-step intake, rule-based AI triage, geospatial mapping, and transparent citizen verification.
