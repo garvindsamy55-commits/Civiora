@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/civiora-ai-3.0/',
+  base: '/CIVIORA-AI/',
   plugins: [react(), tailwindcss()],
 })
