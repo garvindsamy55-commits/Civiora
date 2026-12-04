@@ -14,8 +14,6 @@
 ## Live Demo & Repository
 
 - **Live Application**: https://garvindsamy55-commits.github.io/CIVIORA-AI/
-- **Source Repository**: https://github.com/garvindsamy55-commits/CIVIORA-AI
-
 ---
 
 ## Screenshots
