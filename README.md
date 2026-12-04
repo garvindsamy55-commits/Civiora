@@ -20,9 +20,14 @@
 
 ## Screenshots
 
-| Interactive Map Pinning | Guided Review & Submit | Instant Tracking Confirmation |
-| :---: | :---: | :---: |
-| ![Interactive Map Pinning](docs/screenshots/report-location.jpg) | ![Guided Review & Submit](docs/screenshots/report-review.jpg) | ![Instant Tracking Confirmation](docs/screenshots/report-success.jpg) |
+### 1. Interactive Map Pinning (Guided Issue Wizard)
+![Interactive Map Pinning](docs/screenshots/report-location.jpg)
+
+### 2. Guided Review & Submit
+![Guided Review & Submit](docs/screenshots/report-review.jpg)
+
+### 3. Instant Tracking Confirmation
+![Instant Tracking Confirmation](docs/screenshots/report-success.jpg)
 
 ---
 
