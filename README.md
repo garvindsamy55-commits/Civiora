@@ -2,15 +2,15 @@
 
 > **Smart Civic Intelligence & Urban Problem-Resolution Platform**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-13C6B0?style=for-the-badge)](https://garvindsamy55-commits.github.io/civiora-ai-3.0/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Localhost-13C6B0?style=for-the-badge)](http://localhost:5173/civiora-ai-3.0/#/home)
 [![React](https://img.shields.io/badge/React-19-39BDF8?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-7957FF?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-13C6B0?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
 
 ## Live Demo
 
-- **Live Application**: https://garvindsamy55-commits.github.io/civiora-ai-3.0/
-- **Source Repository**: https://github.com/garvindsamy55-commits/civiora-ai-3.0
+- **Live Application**: http://localhost:5173/civiora-ai-3.0/#/home
+- **Source Repository**: https://github.com/garvindsamy55-commits/CIVIORA-AI
 
 ## Overview
 
